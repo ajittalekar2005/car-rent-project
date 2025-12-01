@@ -1,0 +1,139 @@
+/* General container for the whole component */
+.add-car-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    background-color: #f4f7f6;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+/* The main form element */
+.add-car-form {
+    background-color: #ffffff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 900px;
+}
+
+.add-car-form h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+/* Main layout for the form fields (two columns) */
+.form-layout {
+    display: flex;
+    gap: 40px;
+}
+
+.form-column {
+    flex: 1; /* Each column takes equal space */
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Styling for all input fields and textarea */
+.add-car-form input[type="text"],
+.add-car-form input[type="number"],
+.add-car-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box; /* Important for padding and width */
+    transition: border-color 0.3s;
+}
+
+.add-car-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.add-car-form input:focus,
+.add-car-form textarea:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+/* Image upload and preview section */
+.image-upload-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.image-preview-container {
+    width: 100%;
+    height: 250px;
+    border: 2px dashed #ccc;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.preview-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures the image covers the area nicely */
+}
+
+.preview-placeholder {
+    color: #888;
+}
+
+/* Hiding the default file input */
+input[type="file"] {
+    display: none;
+}
+
+/* Styling the custom file upload button */
+.file-upload-label {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: center;
+    transition: background-color 0.3s;
+}
+
+.file-upload-label:hover {
+    background-color: #0056b3;
+}
+
+
+/* Main submit button */
+.submit-button {
+    width: 100%;
+    padding: 15px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 30px;
+    transition: background-color 0.3s;
+}
+
+.submit-button:hover {
+    background-color: #218838;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+    .form-layout {
+        flex-direction: column;
+    }
+}

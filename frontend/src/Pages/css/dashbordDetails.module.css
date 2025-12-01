@@ -1,0 +1,141 @@
+.hole {
+    height: 100%;
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10%;
+     background: linear-gradient(90deg, #e3ffe7 0%, #d9e7ff 100%);
+
+}
+.detail {
+
+}
+
+.carsinto {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 100%;
+    margin-top: 20px;
+}
+.detailedstructure {
+    display: flex;
+    flex-direction: row;
+    height: 100%;
+    width: 18%;
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    transition: transform 0.2s;
+}
+
+.detailedstructure:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.info p {
+    margin: 0;
+    color: #6c757d;
+    font-size: 0.9rem;
+}
+
+.info h3 {
+    margin: 5px 0 0 0;
+    font-size: 1.8rem;
+    color: #2c3e50;
+}
+
+.icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: rgba(108, 117, 125, 0.1);
+    margin-left: 10px;
+}
+
+.icon p {
+    font-size: 1.8rem;
+    margin: 0;
+}
+
+.recentBooking {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 50%;
+    padding: 1%;
+    border-radius: 15px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.5);
+    border: solid rgba(0, 0, 0, 0) 1px;
+}
+
+.recentBookedCar {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    gap: 20px;
+    height: 50px;
+    border-radius: 10px;
+    border: 1px solid #2c3e5000;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    width: 80%;
+    overflow: hidden;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 100%;
+    border-radius: 50%;
+    background-color: rgba(108, 117, 125, 0.1);
+    margin-left: 10px;
+}
+
+.name_bookedDetail {
+   display: flex;
+   flex-direction: column;
+   gap:3px;
+}
+.name_bookedDetail h5 {
+    margin: 0;
+    color: black;
+    font-size: 0.9rem;
+}
+.name_bookedDetail p {
+    margin: 0;
+    color: black;
+    font-size: 0.8rem;
+}
+
+.prise_status {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap:10px;
+}
+
+
+
+.prise_status p {
+   padding: 5px;
+   color: white;
+   background-color: rgba(65, 242, 65, 0.805);
+   height: 20px;
+   width: fit-content;
+   border-radius: 5px;
+}

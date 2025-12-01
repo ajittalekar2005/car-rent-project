@@ -1,0 +1,145 @@
+ .home-container{
+      height: calc(100vh - 64px);
+      width: 100%;
+      display: flex;
+      flex-direction: row;
+       font-family: 'Arial', sans-serif;
+      background: #2980B9;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to left, #FFFFFF, #6DD5FA, #2980B9);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to left, #FFFFFF, #6DD5FA, #2980B9); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+ }
+
+ .left{
+    height: 100%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+   
+}
+.hero-content {
+    height: fit-content;
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.rap{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20%;
+
+}
+
+.hero-content h1{
+    font-weight: 1000;
+    font-size: 8.5rex;
+    background: linear-gradient(70deg,green, black, #530202, #14686f,rgb(222, 5, 41),rgb(253, 253, 4));
+    background-size: 300% 300%;
+    animation: gradientAnimation 8s infinite linear;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    
+}
+@keyframes gradientAnimation {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+
+.hero-content p{
+    background: linear-gradient(90deg,rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+   font-weight: 640;
+    font-size: 1.2rem;
+}
+
+.rap2 {
+  height: 50px;
+  width: 40%;
+  align-self: flex-start;
+  margin-left: calc((50% - 30%) / 2);
+   margin-top: 6%;
+   
+}
+
+       
+        .rap button  {background-image: linear-gradient(to right, #C33764 0%, #1D2671  51%, #C33764  100%)}
+         .rap button  {
+             height: 50px;
+             width: 70%;
+            text-align: center;
+            text-transform: uppercase;
+            transition: 0.5s;
+            background-size: 200% auto;
+            color: white;            
+            border-radius: 10px;
+            display: block;
+          }
+
+          .rap button :hover {
+            box-shadow: 0 0 20px #eee;
+
+            background-position: right center; /* change the direction of the change here */
+            color: #fff;
+            text-decoration: none;
+
+          }
+         
+
+          
+ .right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.car-image {
+    width: 100%;
+    height: auto;
+    max-width: 80%;
+    object-fit: contain;
+    filter: drop-shadow(0 0 10px rgba(0, 0, 0, 0.2));
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.right{
+    /* background: linear-gradient(90deg,orange, #eb6a6a, #29c4d2,pink); */
+    height: 100%;
+    width: 50%;
+
+ }
+
+
+ 
+         
+
+
+
+
+
+
+
+
+ 

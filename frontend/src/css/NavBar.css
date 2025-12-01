@@ -1,0 +1,143 @@
+/* NavBar.css - Styles for the NavBar component */
+
+.navbar-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: rgb(255, 255, 255);
+  padding: 0 32px;
+  height: 64px;
+  box-shadow: 0 2px 8px lch(56.57% 4.8 19.82 / 0.955);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+/* Add padding to the body to prevent content from being hidden behind the fixed navbar */
+body {
+  padding-top: 64px;
+}
+
+.navbar-left {
+  flex: 1;
+  font-size: 1.7rem;
+  font-weight: bold;
+  color: #1e88e5;
+  letter-spacing: 2px;
+}
+
+.navbar-center {
+  flex: 1.5;
+  height: 65%;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  box-shadow: 0 4px 8px #00000033;
+}
+
+.navbar-link {
+  text-decoration: none;
+  color: #333;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.navbar-link:hover {
+  color: #1e88e5;
+}
+
+.navbar-link.active {
+  color: #1e88e5;
+  font-weight: 600;
+  transform: scale(1.1);
+  transition: all 0.2s ease-in-out;
+ 
+}
+
+.navbar-right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 60px;
+}
+
+.nav-link{
+  display: flex;
+  gap: 20px;
+}
+.navbar-login .navbar-link{
+  text-decoration: none;
+  height: 40px;
+  width:100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgb(255, 254, 254);
+  font-size: 1.1rem;
+  font-weight: 500;
+  background-color: rgb(63, 63, 211);
+  border-radius: 15px;
+  margin-right: 50px;
+
+  transition: color 0.2s;
+}
+
+.navbar-login:hover {
+  scale: 1.1;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+
+
+.inputRef {
+  display: none;
+}
+
+.nav-image {
+  height: 60px;
+  width: 60px;
+  border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #3333331e;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+
+}
+
+.nav-image img{
+   height: 100%;
+   width: 100%;
+   object-fit: cover;
+    object-position: center;
+
+}
+
+.userName {
+ 
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+ 
+
+}
+
+.userName p {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #333;
+}
+
+
