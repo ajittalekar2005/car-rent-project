@@ -1,0 +1,28 @@
+# === FRONTEND (React) ===
+frontend/node_modules/
+frontend/build/
+frontend/.env
+frontend/.DS_Store
+
+# === BACKEND (Java / Tomcat / Eclipse) ===
+backend/.settings/
+backend/.classpath
+backend/.project
+backend/target/
+backend/bin/
+backend/.DS_Store
+
+# === OS FILES ===
+Thumbs.db
+.DS_Store
+
+# === LOGS ===
+*.log
+logs/
+
+# === IDE FILES ===
+.vscode/
+.idea/
+
+# === ENVIRONMENT FILES ===
+*.env
