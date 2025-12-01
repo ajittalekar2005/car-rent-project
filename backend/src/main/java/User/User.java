@@ -67,7 +67,7 @@ public class User {
                 " bookingId INT AUTO_INCREMENT PRIMARY KEY," +
                 " carId INT NOT NULL," +
                 " carName VARCHAR(20)," +
-                " carType VARCHAR(20)," +   // ✅ newly added field
+                " carType VARCHAR(20)," +   
                 " model VARCHAR(10)," +
                 " location VARCHAR(30)," +
                 " carImage VARCHAR(50)," +
@@ -102,7 +102,7 @@ public class User {
                 "bookingPrice INT" +
                 ")";
 
-        // ✅ YOU FORGOT THIS LINE EARLIER
+        
         stm.execute(recent_booking);
         
         System.out.println("All table created");

@@ -45,7 +45,7 @@ public class DisplayCar extends HttpServlet {
          try {
              Class.forName("com.mysql.cj.jdbc.Driver");
 
-             // ✅ Main database that contains users
+           
              Connection mainCon = DriverManager.getConnection(
                      "jdbc:mysql://localhost:3306/car_rent", "root", "root");
 

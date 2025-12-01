@@ -44,7 +44,7 @@ public class MyBooking extends HttpServlet {
         try {
             Class.forName("com.mysql.cj.jdbc.Driver");
 
-            // ✅ Change DB name if required
+           
             Connection con = DriverManager.getConnection(
                     "jdbc:mysql://localhost:3306/"+dataBase, "root", "root");
 
@@ -79,7 +79,7 @@ public class MyBooking extends HttpServlet {
             e.printStackTrace();
         }
 
-        // ✅ Convert ArrayList to JSON and send to React
+       
         Gson gson = new Gson();
         response.getWriter().print(gson.toJson(allBookings));
     }

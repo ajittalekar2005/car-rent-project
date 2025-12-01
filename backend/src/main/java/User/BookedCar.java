@@ -46,20 +46,7 @@ public class BookedCar extends HttpServlet {
         String pickupDate = request.getParameter("pickupDate");
         String returnDate = request.getParameter("returnDate");
 
-        System.out.println("======= BOOKING DATA RECEIVED =======");
-        System.out.println("Car ID       : " + carId);
-        System.out.println("Status       : " + status);
-        System.out.println("Car Name     : " + carName);
-        System.out.println("Model        : " + model);
-        System.out.println("Location     : " + location);
-        System.out.println("Price        : " + price);
-        System.out.println("Booked Date  : " + bookedDate);
-        System.out.println("Image Path   : " + image);
-        System.out.println("Owner        : " + owner);
-        System.out.println("Data Base        : " + dataBase);
-        System.out.println("Pickup Date  : " + pickupDate);
-        System.out.println("Return Date  : " + returnDate);
-        System.out.println("=====================================");
+  
         
         Map<String, Object> booking = new HashMap<String, Object>();
         
