@@ -90,46 +90,9 @@ Car-Rent-Project/
 
 ---
 
-## 🗄 Database Structure (MySQL)
 
-### 1️⃣ **Users Table**
-```
-CREATE TABLE users (
-  id INT AUTO_INCREMENT PRIMARY KEY,
-  name VARCHAR(100),
-  email VARCHAR(100) UNIQUE,
-  password VARCHAR(200),
-  profile_pic VARCHAR(255)
-);
-```
 
-### 2️⃣ **Cars Table**
-```
-CREATE TABLE cars (
-  id INT AUTO_INCREMENT PRIMARY KEY,
-  model VARCHAR(100),
-  type VARCHAR(50),
-  fuel VARCHAR(50),
-  location VARCHAR(100),
-  price_per_day DECIMAL(10,2),
-  image_url VARCHAR(255),
-  available BOOLEAN DEFAULT TRUE
-);
-```
 
-### 3️⃣ **Bookings Table**
-```
-CREATE TABLE bookings (
-  id INT AUTO_INCREMENT PRIMARY KEY,
-  user_id INT,
-  car_id INT,
-  pickup_date DATE,
-  return_date DATE,
-  status VARCHAR(20) DEFAULT 'Booked',
-  FOREIGN KEY (user_id) REFERENCES users(id),
-  FOREIGN KEY (car_id) REFERENCES cars(id)
-);
-```
 
 ---
 
